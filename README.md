@@ -1,16 +1,16 @@
-## Hi there 👋
+# Zevan ⚡
 
-<!--
-**ZevanXRedTeaming/ZevanXRedTeaming** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Red Teamer & Builder** — Zevan Red Teaming
 
-Here are some ideas to get you started:
+Fokus: LLM jailbreaking · prompt injection · pengembangan web
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyek
+
+- **[VOLTRA X-AI](https://voltra-x-ai.vercel.app)** — chatbot AI publik dua mode, Santai dan Teknis, dengan Thinking dan lampiran foto/video/.txt. Live dan bisa langsung dicoba.
+- **Chatify** — aplikasi web chat dark mode ala WhatsApp Web.
+- **[Portofolio](https://zevan-portofolio.vercel.app)** — semua karya di satu tempat.
+
+## Kontak
+
+- WhatsApp: https://wa.me/6285777740915
+- Portofolio: https://zevan-portofolio.vercel.app
