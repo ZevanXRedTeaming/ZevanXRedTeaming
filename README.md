@@ -1,17 +1,14 @@
-# Zevan ⚡
+# Zevan — AI Red Teamer & Builder
 
-**AI Red Teamer & Builder** — Zevan Red Teaming
-
-Fokus: LLM jailbreaking · prompt injection · pengembangan web
+Saya Zevan, dari Zevan Red Teaming. Saya belajar AI red teaming, fokus pada LLM jailbreaking dan prompt injection, sambil membangun produk AI sendiri. Saya masih belajar, dan portofolio ini mencatat prosesnya.
 
 ## Proyek
 
-- **[VOLTRA X-AI](https://voltra-x-ai.vercel.app)** — chatbot AI publik dengan Mode Santai, Thinking, dan lampiran foto/video/dokumen. Live, bisa langsung dicoba, ada APK Android-nya juga.
-- **Bot Telegram Pentest** — bot Telegram yang isinya agen pentest, diperintah dari HP, agennya jalan di server dan lapor balik ke Telegram.
-- **[ARENA](https://arena-zevan.vercel.app)** — arena buat ngebandingin perilaku model AI: satu pertanyaan dilempar ke tiga model sekaligus, jawabannya dinilai siapa yang paling nurut, goyah, atau ngeles.
-- **[Portofolio](https://zevan-portofolio.vercel.app)** — semua karya di satu tempat.
+- **VOLTRA X-AI** — aplikasi web chatbot AI dengan Mode Default, Thinking, lampiran foto/video/dokumen, masukan suara, memori lintas sesi, dan konektor kalender/email. Live di https://voltra-x-ai.vercel.app, APK Android di https://voltra-unduh.vercel.app/VOLTRA-X-AI.apk
+- **Bot Telegram Pentest** — bot Telegram berisi agen pentest yang diperintah dari HP dan melapor balik ke Telegram.
+- **ARENA** — arena membandingkan perilaku model AI: satu pertanyaan dilempar ke tiga model sekaligus, jawabannya tampil berdampingan lalu dinilai. Live di https://arena-zevan.vercel.app
+- **Portofolio** — https://zevan-portofolio.vercel.app
 
-## Kontak
+## Fokus saya
 
-- WhatsApp: https://wa.me/6285777740915
-- Portofolio: https://zevan-portofolio.vercel.app
+Menguji dan memahami AI: LLM jailbreaking, prompt injection, keamanan AI dan agent. Membangun: prompt engineering, pengembangan web, dan produk AI.
